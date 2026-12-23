@@ -1,0 +1,22 @@
+{
+  "name": "expert-committee",
+  "version": "1.0.0",
+  "description": "Expert Committee nomination-contract module: proposal -> HOD clearance -> committee approval -> work orders",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "migrate": "node server/migrate.js",
+    "create-user": "node scripts/create-user.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "test": "node --no-warnings test/flow.test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1"
+  }
+}
